@@ -1,0 +1,11 @@
+body {color: midnightblue; background-color: lightskyblue;}
+p {font-family: arial; font-size: medium;}
+h1 {font-family: arial; font-weight: bold; color: black;}
+h2 {font-family: arial; font-weight: bold; color: black;}
+h3 {font-family: arial; color: black;}
+ul {font-family: arial; font-size: medium;}
+.materials {background-color: mistyrose;}
+.topnav {background-color: mediumslateblue; overflow: hidden;}
+.topnav a {float: left; color: #f2f2f2; 
+	text-align: center; padding: 14px 16 px; text-decoration: none;
+	font-size: 20px }
